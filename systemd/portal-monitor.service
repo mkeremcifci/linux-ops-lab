@@ -1,0 +1,8 @@
+[Unit]
+Description=Portal Health and Disk Monitor
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/portal-monitor.sh
+

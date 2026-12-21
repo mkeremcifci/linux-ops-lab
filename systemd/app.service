@@ -1,0 +1,13 @@
+[Unit]
+Description=App Python HTTP server
+After=network.target
+
+[Service]
+User=ops
+WorkingDirectory=/opt/app
+ExecStart=/usr/bin/python3 /opt/app/app.py
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target 

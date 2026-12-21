@@ -1,0 +1,12 @@
+[Unit]
+Description=Simple Static Web Service
+After=network.target
+
+[Service]
+User=ops
+WorkingDirectory=/opt/web
+ExecStart=/usr/bin/python3 -m http.server 3000 --bind 127.0.0.1
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
